@@ -1,11 +1,11 @@
 module github.com/ccremer/web-powercycle
 
-go 1.25.5
+go 1.26
 
 require (
 	github.com/labstack/echo/v4 v4.15.1
 	github.com/pterm/pterm v0.12.82
-	github.com/urfave/cli/v3 v3.9.0
+	github.com/urfave/cli/v3 v3.16.3
 )
 
 require (
